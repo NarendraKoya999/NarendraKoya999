@@ -19,7 +19,7 @@ I build fast, accessible, SEO-friendly web interfaces. I spent a year at TeKrean
 | Project | What it is |
 |---|---|
 | [Frontend Machine Coding Interview Questions](https://github.com/NarendraKoya999/Frontend-Machine-Coding-Interview-Questions) ![Stars](https://img.shields.io/github/stars/NarendraKoya999/Frontend-Machine-Coding-Interview-Questions?style=social) | A resource I maintain for practising UI implementation and preparing for frontend machine-coding interviews |
-| [Portfolio Website](https://narendrakoya999.github.io/Portfolio-Website/) | My portfolio, built with HTML, CSS, and JavaScript, with a dark mode and an accessible, responsive layout |
+| [Portfolio Website](https://narendrakoya999.github.io/narendra-koya-frontend-developer-portfolio/) | My portfolio, built with HTML, CSS, and JavaScript, with a dark mode and an accessible, responsive layout |
 | [freeCodeCamp JavaScript Projects](https://github.com/NarendraKoya999/freeCodeCamp-JavaScript-Projects) | 25 practice projects using HTML, CSS, and JavaScript (ES6+) |
 
 <!-- Add your own Next.js + TypeScript project here once it is live, with its demo link. -->
