@@ -51,7 +51,7 @@ I contributed to 35+ repositories during GirlScript Summer of Code 2023, focusin
 
 ## Let's connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1d211e?style=for-the-badge&logo=googlechrome&logoColor=c4f16b)](https://narendrakoya999.github.io/Portfolio-Website/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1d211e?style=for-the-badge&logo=googlechrome&logoColor=c4f16b)](https://narendrakoya999.github.io/narendra-koya-frontend-developer-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/narendra-koya/)
 [![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/narendra_koya)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:narendra.koya.in@gmail.com)
