@@ -7,22 +7,32 @@
 
 💼 Open to Full-Time, Remote, Contract & Freelance Opportunities
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1d211e?style=for-the-badge&logo=googlechrome&logoColor=c4f16b)](https://narendrakoya999.github.io/narendra-koya-frontend-developer-portfolio/)
+> **I BUILD. I OPTIMIZE. I SHIP.**
+
+I build responsive, accessible, SEO-friendly web applications and practical digital solutions for businesses.
+
+## 🔗 Explore My Work
+
+| 💼 For Recruiters & Hiring Managers | 🤝 For Businesses & Freelance Clients |
+|---|---|
+| Professional experience, technical expertise, production projects, and resume. | Website development services, affordable packages, interactive demos, and project enquiries. |
+| [![Career Portfolio](https://img.shields.io/badge/Career_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://narendrakoya999.github.io/narendra-koya-frontend-developer-portfolio/) | [![Web Development Services](https://img.shields.io/badge/Web_Development_Services-059669?style=for-the-badge&logo=googlechrome&logoColor=white)](https://narendrakoya999.github.io/narendra-koya-web-development-services/) |
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/narendra-koya/)
 [![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/narendra_koya)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:narendra.koya.in@gmail.com)
-
-> **I BUILD. I OPTIMIZE. I SHIP.**
 
 ## 👨‍💻 About Me
 
 I'm a Frontend Developer with 1 year of professional experience building and maintaining production healthcare web applications using React.js, Next.js, TypeScript, JavaScript, and Vue.js.
 
-I specialize in transforming product requirements and Figma designs into responsive, accessible, maintainable, and SEO-friendly web applications.
+I specialize in transforming product requirements and Figma designs into responsive, accessible, maintainable, and SEO-friendly web interfaces.
 
-Before transitioning into software development, I worked as a Site Engineer for nearly six years, developing a strong foundation in analytical thinking, structured problem-solving, project ownership, team collaboration, and deadline-driven delivery.
+Alongside my professional frontend development career, I offer independent web development services to help small businesses establish and improve their online presence.
 
-I'm passionate about frontend engineering, web performance, accessibility, open-source development, and building meaningful digital experiences.
+Before transitioning into software development, I worked as a Site Engineer for nearly six years, developing a strong foundation in analytical thinking, structured problem-solving, project ownership, stakeholder communication, and deadline-driven delivery.
+
+I'm passionate about frontend engineering, web performance, accessibility, open-source development, and building useful digital products.
 
 ## 🏆 Career Highlights
 
@@ -31,7 +41,8 @@ I'm passionate about frontend engineering, web performance, accessibility, open-
 - ⚡ Contributed to a team that achieved a **100/100 Lighthouse SEO score**.
 - 🌍 Contributed to **35+ open-source repositories** during GirlScript Summer of Code 2023.
 - 🏅 Recognized as a **GSSoC 2023 Top Performer and Top 100 Contributor**.
-- ⭐ Creator and maintainer of a frontend machine coding interview preparation repository.
+- ⭐ Creator and maintainer of an open-source frontend machine coding interview resource.
+- 🛠️ Built three interactive business website demos showcasing independent web development capabilities.
 
 ## 💼 Professional Experience
 
@@ -45,10 +56,10 @@ Contributed to production healthcare web applications while collaborating with U
 
 **React.js · Next.js · TypeScript · Tailwind CSS · REST APIs**
 
-- Developed reusable, responsive, and accessible frontend components.
-- Integrated REST APIs with loading, error, empty, and success states.
-- Contributed to SSR, metadata optimization, and web performance improvements.
-- Worked as part of a team that achieved a 100/100 Lighthouse SEO score.
+- Developed reusable, responsive, and accessible frontend components for an AI-powered healthcare chat interface.
+- Integrated REST APIs and implemented loading, error, empty, and success states.
+- Contributed to server-side rendering (SSR), metadata optimization, and frontend performance improvements.
+- Worked as part of a team that achieved a **100/100 Lighthouse SEO score**.
 
 #### Labsquire — Healthcare Web Application
 
@@ -56,38 +67,90 @@ Contributed to production healthcare web applications while collaborating with U
 
 - Developed modular and reusable frontend components.
 - Managed application state using Vuex.
-- Supported responsive design and cross-browser compatibility.
+- Supported responsive design, frontend performance, and cross-browser compatibility.
 - Resolved UI issues and performed manual functional and regression testing.
-- Reviewed TestGO Figma designs and documented UI/UX feedback.
+- Reviewed TestGO Figma designs and documented usability, responsiveness, and visual consistency feedback.
+- Participated in initial technical discussions for the planned Labsquire-to-TestGO transition.
+
+My development contributions were to the earlier Labsquire application. The product has since transitioned to TestGO.
 
 Collaborated through Git, GitHub, pull requests, code reviews, Jira, and Agile development workflows.
+
+### Earlier Experience — Site Engineer
+
+*Halcyon Engineering and Constructions | June 2017 – April 2023*
+
+Coordinated engineering project execution, stakeholder communication, and delivery timelines across teams. This experience strengthened my problem-solving, collaboration, ownership, and delivery mindset.
 
 ## 🚀 Featured Projects
 
 | Project | Description |
 |---|---|
 | [Frontend Machine Coding Interview Questions](https://github.com/NarendraKoya999/Frontend-Machine-Coding-Interview-Questions) ![GitHub Stars](https://img.shields.io/github/stars/NarendraKoya999/Frontend-Machine-Coding-Interview-Questions?style=social) | An open-source resource featuring practical frontend coding challenges, UI implementation exercises, and technical interview preparation. |
-| [Personal Portfolio Website](https://narendrakoya999.github.io/narendra-koya-frontend-developer-portfolio/) | A responsive and accessible professional portfolio built with HTML, CSS, and JavaScript, featuring dark mode and project showcases. |
+| [Professional Career Portfolio](https://narendrakoya999.github.io/narendra-koya-frontend-developer-portfolio/) | Recruiter-focused portfolio showcasing production frontend experience, professional projects, technical expertise, and resume. |
+| [Web Development Services](https://narendrakoya999.github.io/narendra-koya-web-development-services/) | Business-focused website featuring service packages, interactive industry demos, project workflows, and client enquiry integrations. |
 | [freeCodeCamp JavaScript Projects](https://github.com/NarendraKoya999/freeCodeCamp-JavaScript-Projects) | A collection of 25 practice projects demonstrating JavaScript (ES6+), HTML, CSS, and problem-solving skills. |
 
-## 🛠️ Freelance Services
+## 🛠️ Web Development Services
 
-I help startups, businesses, and individuals build responsive, accessible, and user-friendly web interfaces.
+I offer independent web development services to help small businesses, startups, and professionals build and improve their online presence.
 
 | Service | What I Can Deliver |
 |---|---|
+| Business Website Development | Custom, responsive, mobile-friendly websites |
+| Landing Page Development | Clear, enquiry-focused landing pages |
 | Frontend Development | Modern web interfaces using React.js, Next.js, TypeScript, and Vue.js |
 | Figma to Code | Responsive, reusable UI components from Figma designs |
-| Landing Pages & Websites | Professional, responsive, and SEO-friendly websites |
-| Web Application UI | Dashboards, forms, interactive interfaces, and reusable components |
+| Website Redesign | Modernize outdated websites and improve usability |
+| WhatsApp Integration | Customer enquiry and direct communication flows |
 | REST API Integration | Frontend data integration, state management, loading and error states |
-| Web Performance Optimization | Lazy loading, code splitting, image optimization, and metadata improvements |
+| Performance & SEO | Image optimization, lazy loading, metadata, and search-friendly foundations |
 | Web Accessibility | Semantic HTML, ARIA, keyboard navigation, and WCAG-aligned practices |
-| Bug Fixes & Maintenance | UI fixes, responsive issues, cross-browser compatibility, and manual testing |
+| Bug Fixes & Maintenance | UI fixes, responsive issues, compatibility improvements, and manual testing |
 
-**Have a project in mind?**
+### Industries I Can Support
 
-[Discuss your project on Fiverr](https://www.fiverr.com/narendra_koya) or [contact me directly](mailto:narendra.koya.in@gmail.com).
+- Healthcare & Clinics
+- Restaurants & Cafés
+- Local Service Businesses
+- Retail & Online Stores
+- Education & Coaching
+- Fitness, Salons & Wellness
+
+My services website includes transparent pricing, website packages, clear project workflows, revision policies, and quotation requests.
+
+**Communication available in English and Telugu.**
+
+[![Explore Services](https://img.shields.io/badge/Explore_Website_Services-059669?style=for-the-badge&logo=googlechrome&logoColor=white)](https://narendrakoya999.github.io/narendra-koya-web-development-services/)
+[![Hire on Fiverr](https://img.shields.io/badge/Hire_Me_on_Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/narendra_koya)
+
+## 🎨 Interactive Business Website Demos
+
+Explore self-initiated website concepts demonstrating my frontend development, responsive design, and interaction capabilities.
+
+| Demo | Industry | Key Features |
+|---|---|---|
+| Cedar Dental Studio | Healthcare | Clinic services, practitioner details, and appointment request flow |
+| Olive & Ember | Restaurants & Hospitality | Interactive menu, sample basket, and table enquiry form |
+| Northline Home Services | Local Services | Service categories, FAQs, and quote request flow |
+
+These are fictional demonstration websites, not paid client projects. Sample forms do not send or store customer information.
+
+[Explore all interactive demos](https://narendrakoya999.github.io/narendra-koya-web-development-services/)
+
+## 💡 Product Development
+
+### FollowUp Mitra
+
+![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)
+
+A lightweight customer enquiry and follow-up tracking tool designed for Indian small businesses.
+
+The goal is to help business owners organize incoming enquiries, track customer follow-ups, and reduce missed business opportunities without complex CRM workflows.
+
+**Current stage:** Development and user research.
+
+[Learn more about FollowUp Mitra](https://narendrakoya999.github.io/narendra-koya-web-development-services/)
 
 ## 💻 Technical Skills
 
@@ -113,6 +176,7 @@ I help startups, businesses, and individuals build responsive, accessible, and u
 ![Context API](https://img.shields.io/badge/Context_API-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
 ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
+![Fetch API](https://img.shields.io/badge/Fetch_API-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 
 ### Development Tools & Platforms
 
@@ -127,26 +191,28 @@ I help startups, businesses, and individuals build responsive, accessible, and u
 ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 ![Yarn](https://img.shields.io/badge/Yarn-2C8EBB?style=for-the-badge&logo=yarn&logoColor=white)
 
-### Frontend Engineering
+### AI-Assisted Development
 
-- Component-Based Architecture & Reusable UI Components
-- Next.js App Router & Server-Side Rendering (SSR)
-- Responsive Web Design & Mobile-Friendly Interfaces
-- Web Performance Optimization & Core Web Vitals
-- Search Engine Optimization (SEO)
-- Code Splitting, Lazy Loading & Prefetching
-- Image & Metadata Optimization
-- Semantic HTML, ARIA & WCAG-Aligned Accessibility
-- Cross-Browser Compatibility
-- Manual Functional & Regression Testing
-- Figma-to-Code Implementation
-- Agile Development & Code Reviews
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-222222?style=for-the-badge)
+
+### Frontend Engineering Expertise
+
+| Area | Skills & Practices |
+|---|---|
+| Frontend Architecture | Component-based architecture, reusable UI components, Next.js App Router |
+| Performance | Core Web Vitals, code splitting, lazy loading, prefetching, image optimization |
+| SEO | Server-side rendering (SSR), metadata optimization, semantic HTML, Lighthouse |
+| UI/UX | Figma-to-code implementation, design review, responsive web design |
+| Accessibility | WCAG-aligned practices, ARIA, keyboard navigation, semantic HTML |
+| Testing | Manual functional testing, regression testing, test case writing, cross-browser compatibility |
+| Developer Workflow | Git, pull requests, code reviews, GitHub Actions, Agile/Scrum |
 
 ## 🌍 Open Source Contributions
 
 ### GirlScript Summer of Code 2023 — Top Performer
 
-Contributed to 35+ open-source repositories, focusing on:
+Contributed to **35+ open-source repositories**, focusing on:
 
 - Frontend development and UI improvements
 - Responsive web design
@@ -155,9 +221,26 @@ Contributed to 35+ open-source repositories, focusing on:
 - GitHub issues, pull requests, and code reviews
 - Collaborative software development
 
+Recognized as a **Top Performer and Top 100 Contributor** during GSSoC 2023.
+
 [Explore my merged pull requests](https://github.com/search?q=author%3ANarendraKoya999+is%3Amerged+is%3Apr&type=pullrequests)
 
-## 🎓 Certifications
+### Community Resources
+
+I maintain an open-source frontend machine coding interview resource to help developers strengthen practical UI implementation, problem-solving, and technical interview readiness.
+
+[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NarendraKoya999/Frontend-Machine-Coding-Interview-Questions)
+[![Stars](https://img.shields.io/github/stars/NarendraKoya999/Frontend-Machine-Coding-Interview-Questions?style=for-the-badge)](https://github.com/NarendraKoya999/Frontend-Machine-Coding-Interview-Questions)
+
+## 🎓 Education & Certifications
+
+### Education
+
+**Bachelor of Technology (B.Tech) — Civil Engineering**
+
+Universal College of Engineering and Technology | 2013 – 2017
+
+### Certifications
 
 | Certification | Issuer | Year |
 |---|---|---|
@@ -172,12 +255,13 @@ Contributed to 35+ open-source repositories, focusing on:
 - Scalable frontend architecture
 - Frontend system design
 - Web performance and accessibility
-- Practical machine coding challenges
+- Practical frontend machine coding challenges
+- Building useful digital products for small businesses
 - Expanding towards full-stack development
 
 ## 🤝 Let's Work Together
 
-### For Recruiters & Hiring Managers
+### 💼 For Recruiters & Hiring Managers
 
 I'm open to full-time, remote, and contract opportunities as a:
 
@@ -188,19 +272,38 @@ I'm open to full-time, remote, and contract opportunities as a:
 - JavaScript Developer
 - Associate Software Engineer
 
-### For Freelance Clients & Startups
+Explore my professional portfolio for detailed experience, projects, technical skills, and resume.
 
-Looking for a frontend developer to bring your designs to life, build responsive web interfaces, integrate APIs, optimize performance, or maintain your existing application?
+[![Career Portfolio](https://img.shields.io/badge/View_Career_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://narendrakoya999.github.io/narendra-koya-frontend-developer-portfolio/)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/narendra-koya/)
 
-I'd be happy to discuss your project and how I can contribute.
+### 🚀 For Businesses & Freelance Clients
 
-[![View Portfolio](https://img.shields.io/badge/View_My_Portfolio-1d211e?style=for-the-badge&logo=googlechrome&logoColor=c4f16b)](https://narendrakoya999.github.io/narendra-koya-frontend-developer-portfolio/)
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/narendra-koya/)
-[![Hire on Fiverr](https://img.shields.io/badge/Hire_Me_on_Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/narendra_koya)
-[![Contact Me](https://img.shields.io/badge/Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:narendra.koya.in@gmail.com)
+Looking to launch your first website, redesign an existing one, improve mobile usability, or build a modern frontend application?
+
+I can help turn your requirements into practical, responsive, accessible, and user-friendly digital experiences.
+
+Explore my website packages, interactive demos, and project workflows, or get in touch to discuss your requirements.
+
+[![Services](https://img.shields.io/badge/Explore_My_Services-059669?style=for-the-badge&logo=googlechrome&logoColor=white)](https://narendrakoya999.github.io/narendra-koya-web-development-services/)
+[![Fiverr](https://img.shields.io/badge/Hire_Me_on_Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/narendra_koya)
+
+### 📩 Contact
+
+[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:narendra.koya.in@gmail.com)
+
+📍 Hyderabad, Telangana, India
+
+🌐 Available for local and remote collaboration
+
+🗣️ English & Telugu
 
 ---
 
 <p align="center">
-  <strong>Build with purpose. Optimize for performance. Deliver with ownership.</strong>
+  <strong>I BUILD. I OPTIMIZE. I SHIP.</strong>
+</p>
+
+<p align="center">
+  Build with purpose. Optimize for performance. Deliver with ownership.
 </p>
