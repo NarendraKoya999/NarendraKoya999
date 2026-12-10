@@ -16,7 +16,7 @@ I build responsive, accessible, SEO-friendly web applications and practical digi
 | 💼 For Recruiters & Hiring Managers | 🤝 For Businesses & Freelance Clients |
 |---|---|
 | Professional experience, technical expertise, production projects, and resume. | Website development services, affordable packages, interactive demos, and project enquiries. |
-| [![Career Portfolio](https://img.shields.io/badge/Career_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://narendrakoya999.github.io/narendra-koya-frontend-developer-portfolio/) | [![Web Development Services](https://img.shields.io/badge/Web_Development_Services-059669?style=for-the-badge&logo=googlechrome&logoColor=white)](https://narendrakoya999.github.io/narendra-koya-web-development-services/) |
+| [![Career Portfolio](https://img.shields.io/badge/Career_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://narendrakoya999.github.io/narendra-koya-frontend-developer-portfolio/) | [![Web Development Services](https://img.shields.io/badge/Web_Development_Services-059669?style=for-the-badge&logo=googlechrome&logoColor=white)](https://narendrakoya.pages.dev/) |
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/narendra-koya/)
 [![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/narendra_koya)
@@ -88,7 +88,7 @@ Coordinated engineering project execution, stakeholder communication, and delive
 |---|---|
 | [Frontend Machine Coding Interview Questions](https://github.com/NarendraKoya999/Frontend-Machine-Coding-Interview-Questions) ![GitHub Stars](https://img.shields.io/github/stars/NarendraKoya999/Frontend-Machine-Coding-Interview-Questions?style=social) | An open-source resource featuring practical frontend coding challenges, UI implementation exercises, and technical interview preparation. |
 | [Professional Career Portfolio](https://narendrakoya999.github.io/narendra-koya-frontend-developer-portfolio/) | Recruiter-focused portfolio showcasing production frontend experience, professional projects, technical expertise, and resume. |
-| [Web Development Services](https://narendrakoya999.github.io/narendra-koya-web-development-services/) | Business-focused website featuring service packages, interactive industry demos, project workflows, and client enquiry integrations. |
+| [Web Development Services](https://narendrakoya.pages.dev/) | Business-focused website featuring service packages, interactive industry demos, project workflows, and client enquiry integrations. |
 | [freeCodeCamp JavaScript Projects](https://github.com/NarendraKoya999/freeCodeCamp-JavaScript-Projects) | A collection of 25 practice projects demonstrating JavaScript (ES6+), HTML, CSS, and problem-solving skills. |
 
 ## 🛠️ Web Development Services
@@ -121,7 +121,7 @@ My services website includes transparent pricing, website packages, clear projec
 
 **Communication available in English and Telugu.**
 
-[![Explore Services](https://img.shields.io/badge/Explore_Website_Services-059669?style=for-the-badge&logo=googlechrome&logoColor=white)](https://narendrakoya999.github.io/narendra-koya-web-development-services/)
+[![Explore Services](https://img.shields.io/badge/Explore_Website_Services-059669?style=for-the-badge&logo=googlechrome&logoColor=white)](https://narendrakoya.pages.dev/)
 [![Hire on Fiverr](https://img.shields.io/badge/Hire_Me_on_Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/narendra_koya)
 
 ## 🎨 Interactive Business Website Demos
@@ -136,7 +136,7 @@ Explore self-initiated website concepts demonstrating my frontend development, r
 
 These are fictional demonstration websites, not paid client projects. Sample forms do not send or store customer information.
 
-[Explore all interactive demos](https://narendrakoya999.github.io/narendra-koya-web-development-services/)
+[Explore all interactive demos](https://narendrakoya.pages.dev/)
 
 ## 💡 Product Development
 
@@ -150,7 +150,7 @@ The goal is to help business owners organize incoming enquiries, track customer 
 
 **Current stage:** Development and user research.
 
-[Learn more about FollowUp Mitra](https://narendrakoya999.github.io/narendra-koya-web-development-services/)
+[Learn more about FollowUp Mitra](https://narendrakoya.pages.dev/)
 
 ## 💻 Technical Skills
 
@@ -285,7 +285,7 @@ I can help turn your requirements into practical, responsive, accessible, and us
 
 Explore my website packages, interactive demos, and project workflows, or get in touch to discuss your requirements.
 
-[![Services](https://img.shields.io/badge/Explore_My_Services-059669?style=for-the-badge&logo=googlechrome&logoColor=white)](https://narendrakoya999.github.io/narendra-koya-web-development-services/)
+[![Services](https://img.shields.io/badge/Explore_My_Services-059669?style=for-the-badge&logo=googlechrome&logoColor=white)](https://narendrakoya.pages.dev/)
 [![Fiverr](https://img.shields.io/badge/Hire_Me_on_Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/narendra_koya)
 
 ### 📩 Contact
