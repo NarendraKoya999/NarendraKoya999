@@ -86,6 +86,7 @@ Coordinated engineering project execution, stakeholder communication, and delive
 
 | Project | Description |
 |---|---|
+| [TaskFlow V2](https://github.com/NarendraKoya999/taskflow) · [Live demo](https://taskflow-v2-by-narendra.netlify.app/) | Independent full-stack engineering project for freelancer and client deliverable management. React, Supabase Auth, PostgreSQL, owner-scoped RLS and Playwright; public fictional demo. |
 | [Frontend Machine Coding Interview Questions](https://github.com/NarendraKoya999/Frontend-Machine-Coding-Interview-Questions) ![GitHub Stars](https://img.shields.io/github/stars/NarendraKoya999/Frontend-Machine-Coding-Interview-Questions?style=social) | An open-source resource featuring practical frontend coding challenges, UI implementation exercises, and technical interview preparation. |
 | [Professional Career Portfolio](https://narendrakoya999.github.io/narendra-koya-frontend-developer-portfolio/) | Recruiter-focused portfolio showcasing production frontend experience, professional projects, technical expertise, and resume. |
 | [Web Development Services](https://narendrakoya.pages.dev/) | Business-focused website featuring service packages, interactive industry demos, project workflows, and client enquiry integrations. |
@@ -139,6 +140,16 @@ These are fictional demonstration websites, not paid client projects. Sample for
 [Explore all interactive demos](https://narendrakoya.pages.dev/)
 
 ## 💡 Product Development
+
+### TaskFlow V2 — Freelancer Workflow & Task Management
+
+An independent product concept exploring how freelancers and independent developers organize client projects, prioritize work and track deadlines.
+
+**Engineering:** React, JavaScript, Supabase Auth, PostgreSQL, row-level security, Node.js, Playwright and Netlify. Built and tested project/task CRUD, owner isolation, session handling, privacy export and account deletion in scoped local and fictional hosted QA exercises.
+
+**Current stage:** Public interactive portfolio demo (fictional data, no real-user registration or cloud persistence in the demo). Product-market fit and real-user adoption remain unvalidated.
+
+[Source code](https://github.com/NarendraKoya999/taskflow) · [Live demo](https://taskflow-v2-by-narendra.netlify.app/demo/) · [Engineering case study](https://taskflow-v2-by-narendra.netlify.app/engineering/)
 
 ### FollowUp Mitra
 
